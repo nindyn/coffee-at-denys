@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Еспресо", "category": "Кава", "price": 55, "volume": "40 мл", "image": "images/espresso.jpg", "description": "Насичений шот із щільною золотистою пінкою." },
+  { "id": 2, "name": "Американо", "category": "Кава", "price": 65, "volume": "250 мл", "image": "images/americano.jpg", "description": "М’яка чорна кава для неквапливого ранку." },
+  { "id": 3, "name": "Капучино", "category": "Кава", "price": 85, "volume": "250 мл", "image": "images/cappuccino.jpg", "description": "Еспресо, оксамитове молоко та лате-арт." },
+  { "id": 4, "name": "Лате", "category": "Кава", "price": 95, "volume": "350 мл", "image": "images/latte.jpg", "description": "Ніжні шари молока, кави та пишної піни." },
+  { "id": 5, "name": "Зелений чай", "category": "Чай", "price": 70, "volume": "300 мл", "image": "images/green-tea.jpg", "description": "Листовий чай зі свіжим легким ароматом." },
+  { "id": 6, "name": "Круасан класичний", "category": "Випічка", "price": 85, "volume": "1 шт.", "image": "images/croissant.jpg", "description": "Хрусткий листковий круасан на вершковому маслі." },
+  { "id": 7, "name": "Печиво з шоколадом", "category": "Випічка", "price": 65, "volume": "1 шт.", "image": "images/cookies.jpg", "description": "Тепле печиво зі шматочками темного шоколаду." },
+  { "id": 8, "name": "Чізкейк з ягодами", "category": "Десерти", "price": 165, "volume": "1 порція", "image": "images/cheesecake.jpg", "description": "Вершковий чізкейк із лохиною та полуничним соусом." }
+]
